@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Acme Bank — Template Store</title>
+    <meta name="description" content="The Acme Bank Internal Developer Platform's curated catalog of azd templates." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Acme Bank · Internal Developer Platform</p>
+        <h1>Template Store</h1>
+        <p class="lede">
+          Curated, opinionated paved roads for new Acme Bank services. Each template ships with our
+          baseline guardrails — CodeQL, dependency review, SBOM, provenance attestation, OIDC
+          deploys — wired up from minute zero.
+        </p>
+        <p class="cli-hint">
+          Already have <code>azd</code>? Run
+          <code>azd init -t &lt;repository&gt;</code> with any template below.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="catalog-heading">
+        <h2 id="catalog-heading" class="visually-hidden">Available templates</h2>
+        <div id="catalog" class="catalog" aria-busy="true">
+          <p class="loading">Loading the catalog…</p>
+        </div>
+      </section>
+
+      <section class="cli-setup">
+        <h2>Add the catalog to your <code>azd</code> CLI</h2>
+        <p>
+          Register the Acme catalog once on your machine, and every Acme template appears in
+          <code>azd template list</code>:
+        </p>
+        <pre><code>azd template source add acme \
+  --type url \
+  --location https://raw.githubusercontent.com/octodemo/acme-bank-templates/main/templates.json \
+  --name "Acme Bank"</code></pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Maintained by the Acme Bank platform team. Source on
+        <a href="https://github.com/octodemo/acme-bank-templates">GitHub</a>.
+      </p>
+    </footer>
+
+    <script type="module" src="./store.js"></script>
+  </body>
+</html>

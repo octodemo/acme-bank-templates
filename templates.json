@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Acme Bank — .NET Microservice",
+    "description": "Paved-road .NET 10 microservice for the Acme Bank platform. Includes EF Core data access with in-memory dev fallback, OpenAPI, Application Insights wiring, digest-pinned Dockerfile, CodeQL, SBOM and provenance attestation, dependency review, and OIDC deploy with azd. Joins an existing Acme Bank Azure environment.",
+    "repositoryPath": "octodemo/acme-bank-microservice-template",
+    "tags": ["dotnet", "container-apps", "microservice", "acme-bank", "golden-path"]
+  },
+  {
+    "name": "Acme Bank — React Frontend",
+    "description": "Paved-road React 19 + TypeScript + Vite frontend for the Acme Bank platform. Includes Tanstack Query, React Router v7, Vitest, ESLint, nginx-served Docker image with a configurable BFF proxy, CodeQL, SBOM and provenance attestation, dependency review, and OIDC deploy with azd. Joins an existing Acme Bank Azure environment.",
+    "repositoryPath": "octodemo/acme-bank-frontend-template",
+    "tags": ["typescript", "react", "vite", "container-apps", "frontend", "acme-bank", "golden-path"]
+  }
+]
